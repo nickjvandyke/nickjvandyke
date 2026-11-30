@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/nickjvandyke/nickjvandyke/main/wave.gif" height="30px" /> Hi, I'm Nick <img align="right" src="https://komarev.com/ghpvc/?username=nickjvandyke&style=flat-square" alt="Profile views badge" /> 
 
-I build tools for engineers, and I believe a happy engineer is a productive engineer.
+I build systems and tools for engineers, and I believe a happy engineer is a productive engineer.
 
 I mostly focus on developer experience: editor tooling, AI-agent integration, and static analysis. My favorite projects are the ones that "just work" and make another engineer's day a little smoother.
 
